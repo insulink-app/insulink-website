@@ -19,7 +19,6 @@ assets/js/i18n.js   DE/EN dictionary
 assets/js/main.js   theme, language, screens strip, data flow, scroll reveal
 assets/img/         logo + icon (from the app, downscaled), social.jpg (link preview)
 assets/fonts/       Atkinson Hyperlegible Next (self-hosted) + Phosphor icon subset
-design/website/     the redesign: WEBSITE.md, target images, reference HTML
 robots.txt, sitemap.xml
 ```
 
