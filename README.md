@@ -18,12 +18,13 @@ assets/css/style.css
 assets/js/i18n.js   DE/EN dictionary
 assets/js/main.js   theme, language, screens strip, data flow, scroll reveal
 assets/img/         logo + icon (from the app, downscaled), social.jpg (link preview)
-assets/fonts/       Phosphor icon subset (sun and moon on the legal pages)
+assets/fonts/       Atkinson Hyperlegible Next (self-hosted) + Phosphor icon subset
 design/website/     the redesign: WEBSITE.md, target images, reference HTML
 robots.txt, sitemap.xml
 ```
 
-No build step. Pure HTML/CSS/JS; Atkinson Hyperlegible Next via Google Fonts.
+No build step. Pure HTML/CSS/JS; Atkinson Hyperlegible Next is served from
+`assets/fonts/`, so no page contacts Google Fonts.
 Every colour is a token at the top of `style.css` (dark and light, taken from the
 app's `insulink_colors.dart`); components only use `var(--…)`.
 
