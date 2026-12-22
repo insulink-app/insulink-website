@@ -1,5 +1,5 @@
 /* Insulink: project homepage, styled like the app (insulink-app
-   lib/src/theme/insulink_colors.dart and design/website/WEBSITE.md).
+   lib/src/theme/insulink_colors.dart).
    Every colour is a token here; components never use a hex value. */
 
 :root {
